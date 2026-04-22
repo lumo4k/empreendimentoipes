@@ -152,6 +152,24 @@ body {
     max-width: 600px;
 }
 
+.hero-highlight-box {
+    background-color: var(--ipe-pink);
+    color: var(--white);
+    padding: 15px 30px;
+    border-radius: 4px;
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-bottom: 30px;
+    display: inline-block;
+    box-shadow: 0 10px 20px rgba(255, 105, 180, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hero-highlight-box strong {
+    font-weight: 800;
+}
+
 .cta-button {
     display: inline-block;
     padding: 16px 45px;
